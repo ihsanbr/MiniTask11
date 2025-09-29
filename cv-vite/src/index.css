@@ -1,0 +1,31 @@
+:root{
+--bg: #f6f7fb;
+--card: #ffffff;
+--text: #1f2937;
+--muted: #6b7280;
+--accent: #0ea5a4;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5;margin:0;background:var(--bg);color:var(--text)}
+.container{display:flex;max-width:1000px;margin:32px auto;padding:20px;gap:24px}
+.sidebar{width:300px;background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.content{flex:1;background:var(--card);padding:28px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+.photo img{width:160px;height:160px;border-radius:12px;object-fit:cover;display:block;margin:0 auto}
+.name{font-size:20px;text-align:center;margin:12px 0 4px}
+.role{text-align:center;color:var(--muted);margin:0 0 12px}
+.contact h3, .skills h3, .languages h3{margin:12px 0 8px}
+.contact ul, .skills ul, .languages ul{list-style:none;padding:0;margin:0}
+.contact li{margin-bottom:6px}
+.contact a{color:var(--accent);text-decoration:none}
+.skills ul li, .languages ul li{background:rgba(14,165,164,0.06);padding:6px 8px;border-radius:6px;margin-bottom:6px;display:inline-block}
+.actions{display:flex;gap:8px;margin-top:16px}
+.actions button{flex:1;padding:8px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer}
+.content h2{margin-top:0}
+.meta{color:var(--muted);font-size:13px;margin-bottom:6px}
+.summary p{color:var(--text);margin-top:6px}
+@media(max-width:880px){.container{flex-direction:column;padding:14px}.sidebar{width:100%}}
+/* Tema gelap */
+body.dark{background:#0b1220;color:#e6eef8}
+body.dark .sidebar, body.dark .content{background:#071027}
+body.dark .skills ul li{background:rgba(255,255,255,0.03)}
+@media print{body{background:white}.container{box-shadow:none;margin:0;padding:0}.actions{display:none}}
